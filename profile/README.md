@@ -4,7 +4,7 @@
 
 ---
 
-## **Who We Are**
+## **Who We Are** 
 
 **Orixas.dev** is an open-source initiative dedicated to creating a unique ecosystem of AI-powered agents. Our mission is to cover the entire software development lifecycle, with each agent embodying the spirit, wisdom (axé), and domain of an Orixá.
 
@@ -39,12 +39,14 @@ We are actively looking for contributors with a passion for **AI, LLMs, TypeScri
 ---
 
 ### **Find Us Around the Web**
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G2G01L9NL6)
 
 <p align="center">
-  <a href="https://warpcast.com/~/channel/orixas"><strong>Farcaster</strong></a> &nbsp;&nbsp;&bull;&nbsp;&nbsp;
-  <a href="https://twitter.com/orixasdev"><strong>X (Twitter)</strong></a> &nbsp;&nbsp;&bull;&nbsp;&nbsp;
-  <a href="https://github.com/Orixasdev"><strong>GitHub</strong></a>
+  <a href="https://farcaster.xyz/tchefoundation"><strong>Farcaster</strong></a> &nbsp;&nbsp;&bull;&nbsp;&nbsp;
+  <a href="https://twitter.com/tchefoundation"><strong>Ko-fi</strong></a> &nbsp;&nbsp;&bull;&nbsp;&nbsp;
+  <a href="https://orixas.dev"><strong>Website</strong></a>
 </p>
+
 
 
 <p align="center">
