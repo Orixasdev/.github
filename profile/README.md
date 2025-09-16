@@ -1,8 +1,8 @@
-# 🏛️ Welcome to the House of Oracles of Orixas.dev
+<img src="https://orixas.dev/assets/images/github-top.png" alt="orixas.dev">
+<h1>  Welcome to the House of Orixas.dev </h1>
 
 > ### _Building a divine pantheon of AI development partners._
 
----
 
 ## **Who We Are** 
 
